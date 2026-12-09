@@ -1,4 +1,4 @@
 python-docx
-docxtpl
+docform
 pdfminer
 phonenumbers

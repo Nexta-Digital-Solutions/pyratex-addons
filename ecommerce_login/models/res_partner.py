@@ -1,7 +1,7 @@
 from odoo import fields, models, api, _
 from docx import Document
 from docx.shared import Mm
-from docxtpl import DocxTemplate,InlineImage
+from docform import DocxTemplate,InlineImage
 import jinja2
 import tempfile
 from PyPDF2 import PdfFileMerger
